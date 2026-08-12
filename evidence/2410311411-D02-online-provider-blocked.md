@@ -6,6 +6,8 @@ Student ID: 2410311411
 
 Blocked: no explicit course authorization for OpenCode Go purchase, subscription, account login, or API Key creation has been provided.
 
+Hermes CLI was later installed and version-verified for D01, but installation alone does not authorize or configure an online Provider. No Hermes Provider login, Key configuration, or online model call has been performed.
+
 ## Actions Deliberately Not Performed
 
 - No provider account login
